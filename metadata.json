@@ -1,0 +1,6 @@
+{
+  "name": "KASH CLOTHES",
+  "description": "Precision-tailored luxury menswear online store featuring bespoke suits, structured pant coats, and wide-leg baggy trousers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
